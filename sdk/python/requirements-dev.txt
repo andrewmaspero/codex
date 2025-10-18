@@ -1,0 +1,20 @@
+# Development dependencies for Codex Python SDK
+
+# Testing
+pytest>=7.0
+pytest-asyncio>=0.21.0
+
+# Code formatting
+black>=22.0
+isort>=5.0
+
+# Type checking
+mypy>=1.0
+
+# Linting
+flake8>=5.0
+
+# Build tools
+build>=0.8.0
+setuptools>=61.0
+wheel>=0.37.0
